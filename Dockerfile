@@ -1,4 +1,4 @@
-FROM runpod/base:2.1.1-cuda1320-ubuntu2404
+FROM nvidia/cuda:12.2.2-devel-ubuntu22.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 
